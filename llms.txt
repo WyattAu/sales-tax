@@ -1,10 +1,10 @@
 # sales-tax
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> US sales tax document arithmetic — nexus-gated, destination-sourced, exact rational rates, explicit rounding scope. Rates and taxability are inputs; the rate database is a data service, not a library. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [sales-tax](https://docs.rs/sales-tax): v?, 
+- [sales-tax](https://docs.rs/sales-tax): v0.2.1, US sales tax document arithmetic — nexus-gated, destination-sourced, exact rational rates, explicit rounding scope. Rates and taxability are inputs; the rate database is a data service, not a library
 
 ## Docs
 
