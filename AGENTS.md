@@ -27,3 +27,14 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Crate manifest and policy scope | `Cargo.toml` |
+| Advisory audit and license policy | `deny.toml` |
+| Supply-chain policy | `supply-chain/` |
+| Property test suite and regressions | `tests/` |
+| CI gates for this repo | `.github/workflows/` |
+| Registry entry (tier, area, status) | `../engineering-standards/estate.yml` |
